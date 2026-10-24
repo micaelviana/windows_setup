@@ -21,7 +21,7 @@ def main():
     run_command("powershell -Command \"scoop bucket add extras\"")
 
     # Install applications via scoop
-    apps = ["aria2", "7zip", "git", "psfzf", "psreadline"]
+    apps = ["aria2", "7zip", "git", "psfzf", "psreadline", "window-switcher"]
     for app in apps:
         print(f"Installing {app}...")
         # Assuming scoop is in the PATH after installation.
