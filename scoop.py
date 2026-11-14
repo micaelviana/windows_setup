@@ -20,8 +20,14 @@ def main():
     print("Adding 'extras' bucket to scoop...")
     run_command("powershell -Command \"scoop bucket add extras\"")
 
+    # Add the nirsoft bucket
+    print("You should restart your shell before execute this program, otherwise the scoop command will not going to be found")
+    print("Adding 'nirsoft' bucket to scoop...")
+    run_command("powershell -Command \"scoop bucket add nirsoft\"")
+
+
     # Install applications via scoop
-    apps = ["aria2", "7zip", "git", "psfzf", "psreadline", "window-switcher"]
+    apps = ["aria2", "7zip", "git", "psfzf", "psreadline", "window-switcher", "nirsoft/nircmd"]
     for app in apps:
         print(f"Installing {app}...")
         # Assuming scoop is in the PATH after installation.
