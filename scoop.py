@@ -25,9 +25,22 @@ def main():
     print("Adding 'nirsoft' bucket to scoop...")
     run_command("powershell -Command \"scoop bucket add nirsoft\"")
 
+    # Add the nerd-fonts bucket
+    print("Adding 'nerd-fonts' bucket to scoop...")
+    run_command("powershell -Command \"scoop bucket add nerd-fonts\"")
 
     # Install applications via scoop
-    apps = ["aria2", "7zip", "git", "psfzf", "psreadline", "window-switcher", "nirsoft/nircmd"]
+    apps = [
+        "aria2",
+        "7zip",
+        "git",
+        "psfzf",
+        "psreadline",
+        "window-switcher",
+        "nirsoft/nircmd",
+        "nerd-fonts/CodeNewRoman-NF",
+        "nerd-fonts/Hack-NF",
+    ]
     for app in apps:
         print(f"Installing {app}...")
         # Assuming scoop is in the PATH after installation.
