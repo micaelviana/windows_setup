@@ -16,6 +16,9 @@ fnm env --use-on-cd | Out-String | Invoke-Expression
 Set-PSReadLineOption -PredictionSource History
 Set-PSReadLineOption -BellStyle None
 
+# Ctrl+u: apagar do cursor até o início da linha (como no bash/zsh)
+Set-PSReadLineKeyHandler -Chord 'Ctrl+u' -Function BackwardDeleteInput
+
 # Fzf
 Import-Module PSFzf
 # replace 'Ctrl+t' and 'Ctrl+r' with your preferred bindings:
