@@ -20,7 +20,6 @@ def main():
         ["winget", "install", "Raycast", "--source", "msstore"],
         ["winget", "install", "--id", "7zip.7zip", "--exact", "--source", "winget"],
         ["winget", "install", "--id", "sharkdp.bat", "--exact", "--source", "winget"],
-        ["winget", "install", "--id", "Espanso.Espanso", "--exact", "--source", "winget"],
         ["winget", "install", "--id", "voidtools.Everything", "--exact", "--source", "winget"],
         ["winget", "install", "--id", "eza-community.eza", "--exact", "--source", "winget"],
         ["winget", "install", "--id", "sharkdp.fd", "--exact", "--source", "winget"],

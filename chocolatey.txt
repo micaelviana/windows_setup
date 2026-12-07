@@ -1,7 +1,6 @@
 7zip
 bat
 bat
-espanso
 everything
 eza
 fd
